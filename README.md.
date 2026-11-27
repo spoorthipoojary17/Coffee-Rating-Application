@@ -1,0 +1,72 @@
+# ☕ Coffee Rating Application
+
+An interactive coffee voting application built using Python Flask, SQLite, HTML, CSS, and JavaScript.
+
+## Project Overview
+
+The Coffee Rating Application allows users to explore different coffee varieties, vote for their favourite coffee, and view a live leaderboard based on voting results.
+
+## Features
+
+- Displays six different coffee varieties.
+- Interactive voting buttons.
+- Flask REST API for voting.
+- SQLite database for storing vote counts.
+- Dynamic UI updates without refreshing the page.
+- Live leaderboard showing top-rated coffees.
+- Responsive user interface.
+
+## Technologies Used
+
+- Python
+- Flask
+- SQLite
+- HTML
+- CSS
+- JavaScript
+- REST API
+
+## Coffee Varieties
+
+1. Espresso
+2. Cappuccino
+3. Latte
+4. Mocha
+5. Americano
+6. Cold Coffee
+
+## API Endpoints
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/api/coffees` | Get all coffees and vote counts |
+| POST | `/api/vote` | Increment a coffee's vote count |
+| GET | `/` | Display the application |
+
+## Installation and Execution
+
+1. Clone the repository:
+
+   `git clone YOUR_GITHUB_REPOSITORY_URL`
+
+2. Install dependencies:
+
+   `pip install -r requirements.txt`
+
+3. Run the application:
+
+   `python app.py`
+
+4. Open `http://127.0.0.1:5000` in your browser.
+
+## Database
+
+The application uses SQLite to store coffee names, descriptions, and vote counts.
+
+## Project Objective
+
+To develop an interactive voting system with backend API persistence, database count increments, dynamic UI updates, and a live leaderboard.
+
+## Author
+
+Spoorthi Poojary
